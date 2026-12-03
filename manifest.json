@@ -1,7 +1,7 @@
 {
   "name": "AN Məktəbə Hazırlıq",
   "short_name": "Məktəbə Hazırlıq",
-  "description": "AN Psixoloji Dəstək və Reabilitasiya Mərkəzi — Məktəbə hazırlıq proqramı",
+  "description": "Məktəbə hazırlıq proqramı",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
